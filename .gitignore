@@ -1,0 +1,11 @@
+/ .env
+node_modules/
+.env.local
+/.env.*.local
+dist/
+.DS_Store
+
+# Keys and logs
+vertex-sa-key.json
+*.log
+tmp/

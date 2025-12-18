@@ -1,0 +1,20 @@
+{
+  "name": "ai-qa-math-computer",
+  "version": "0.1.0",
+  "description": "Local web app: ask math and computer questions to OpenAI via server proxy. Includes MathJax and theme.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.0.0",
+    "express": "^4.18.2",
+    "express-session": "^1.18.2",
+    "google-auth-library": "^10.5.0",
+    "openai": "^4.8.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
